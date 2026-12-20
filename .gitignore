@@ -1,0 +1,12 @@
+# Executable files
+*.exe
+
+# Generated smart card and journey data
+smart_cards.txt
+journeys.txt
+transactions.txt
+
+# Temporary files
+*.o
+*.obj
+*.log
